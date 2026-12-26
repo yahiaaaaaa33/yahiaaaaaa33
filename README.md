@@ -1,10 +1,10 @@
 # Yahia Bensouissi
 
-Étudiant en Business Information Systems à la FSEGN (Nabeul, Tunisie). Je transforme des données brutes et des besoins métier en tableaux de bord, en API et en outils d'IA.
+**Passionné par l'innovation et l'intelligence artificielle**, j'aime partir d'un vrai besoin et en faire quelque chose qui marche : un tableau de bord, une API ou un outil d'IA.
 
-**Je cherche un stage à partir de février 2027**, en données, BI, IA ou développement, en Tunisie ou à l'étranger.
+J'étudie les Business Information Systems à la FSEGN (Nabeul, Tunisie), entre le métier et la technique. L'IA générative, les LLM et tout ce qu'on peut tirer des données m'attirent particulièrement. J'ai aussi fait partie de l'AIESEC, une expérience associative internationale, en équipe.
 
-*Business Information Systems student in Tunisia, looking for a data, BI, AI or software internship from February 2027.*
+*Passionate about innovation and AI. I like turning real needs into things that work: dashboards, APIs and AI tools.*
 
 ## Projets
 
