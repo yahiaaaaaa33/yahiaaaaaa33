@@ -1,14 +1,12 @@
 # Yahia Bensouissi
 
-**Passionné par l'innovation et l'intelligence artificielle**, j'aime partir d'un vrai besoin et en faire quelque chose qui marche : un tableau de bord, une API ou un outil d'IA.
+**Passionate about innovation and artificial intelligence**, I like starting from a real need and turning it into something that works: a dashboard, an API or an AI tool.
 
-J'étudie les Business Information Systems à la FSEGN (Nabeul, Tunisie), entre le métier et la technique. L'IA générative, les LLM et tout ce qu'on peut tirer des données m'attirent particulièrement. J'ai aussi fait partie de l'AIESEC, une expérience associative internationale, en équipe.
+I study Business Information Systems at FSEGN (Nabeul, Tunisia), where business meets technology. I'm especially drawn to generative AI, LLMs and everything data can tell us. I was also a member of AIESEC, an international student organization, where I worked as part of a team.
 
-*Passionate about innovation and AI. I like turning real needs into things that work: dashboards, APIs and AI tools.*
+## Skills
 
-## Compétences
-
-**Données et BI**
+**Data and BI**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
@@ -17,13 +15,13 @@ J'étudie les Business Information Systems à la FSEGN (Nabeul, Tunisie), entre 
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
 
-**Intelligence artificielle**
+**Artificial intelligence**
 
-![IA générative](https://img.shields.io/badge/IA%20g%C3%A9n%C3%A9rative-6E56CF?style=for-the-badge)
-![LLM et chatbots](https://img.shields.io/badge/LLM%20et%20chatbots-6E56CF?style=for-the-badge)
-![API Claude](https://img.shields.io/badge/API%20Claude-C15F3C?style=for-the-badge&logo=claude&logoColor=white)
+![Generative AI](https://img.shields.io/badge/Generative%20AI-6E56CF?style=for-the-badge)
+![LLMs and chatbots](https://img.shields.io/badge/LLMs%20and%20chatbots-6E56CF?style=for-the-badge)
+![Claude API](https://img.shields.io/badge/Claude%20API-C15F3C?style=for-the-badge&logo=claude&logoColor=white)
 
-**Développement**
+**Development**
 
 ![Java](https://img.shields.io/badge/Java-C74634?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-4E8A2E?style=for-the-badge&logo=springboot&logoColor=white)
@@ -34,7 +32,7 @@ J'étudie les Business Information Systems à la FSEGN (Nabeul, Tunisie), entre 
 ![HTML5](https://img.shields.io/badge/HTML5-C9401F?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
 
-**Bases de données**
+**Databases**
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -42,7 +40,7 @@ J'étudie les Business Information Systems à la FSEGN (Nabeul, Tunisie), entre 
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-3B8132?style=for-the-badge&logo=mongodb&logoColor=white)
 
-**Outils et méthodes**
+**Tools and methods**
 
 ![Git](https://img.shields.io/badge/Git-D13B22?style=for-the-badge&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-1D63ED?style=for-the-badge&logo=docker&logoColor=white)
@@ -50,19 +48,19 @@ J'étudie les Business Information Systems à la FSEGN (Nabeul, Tunisie), entre 
 ![Figma](https://img.shields.io/badge/Figma-8A3FD1?style=for-the-badge&logo=figma&logoColor=white)
 ![Scrum](https://img.shields.io/badge/Scrum-0B6E8A?style=for-the-badge)
 
-**Langues :** arabe (langue maternelle), français (B2), anglais (B2)
+**Languages:** Arabic (native), French (B2), English (B2)
 
-## Projets
+## Projects
 
-| Projet | En bref | Technologies |
+| Project | In short | Built with |
 |---|---|---|
-| **[Pipeline KPI pour un PMO](https://github.com/yahiaaaaaa33/pmo-kpi-pipeline)** · [démo](https://yahiaaaaaa33.github.io/pmo-kpi-pipeline/) | Des CSV mal saisis à un tableau de bord, avec contrôle qualité et mise en quarantaine | Python, pandas, SQL |
-| **[Assistant de données IA](https://github.com/yahiaaaaaa33/assistant-donnees-ia)** | Une question en français, une réponse et son SQL, en lecture seule garantie par le code | Python, API Claude, SQLite |
-| **[Covoiturage](https://github.com/yahiaaaaaa33/covoiturage-android)** | Application Android : publier un trajet, demander et accorder des places | Java, Android, SQLite |
-| **[API de gestion de produits](https://github.com/yahiaaaaaa33/gestion-produits-api)** | Catalogue avec catégories, recherche et validation | Java, Spring Boot, MySQL |
-| **[API de réseau social](https://github.com/yahiaaaaaa33/reseau-social-api)** | Utilisateurs, publications, réactions et hashtags | Java, Spring Boot, MySQL |
+| **[PMO KPI pipeline](https://github.com/yahiaaaaaa33/pmo-kpi-pipeline)** · [demo](https://yahiaaaaaa33.github.io/pmo-kpi-pipeline/) | Turns messy CSV files into a project dashboard, with quality checks and quarantine for bad rows | Python, pandas, SQL |
+| **[AI data assistant](https://github.com/yahiaaaaaa33/assistant-donnees-ia)** | Ask a question in French, get the answer and its SQL, with read-only access enforced by the code | Python, Claude API, SQLite |
+| **[Carpooling app](https://github.com/yahiaaaaaa33/covoiturage-android)** | Android app to post a trip, request seats and accept passengers | Java, Android, SQLite |
+| **[Product management API](https://github.com/yahiaaaaaa33/gestion-produits-api)** | Catalog with categories, search and validation | Java, Spring Boot, MySQL |
+| **[Social network API](https://github.com/yahiaaaaaa33/reseau-social-api)** | Users, posts, reactions and hashtags | Java, Spring Boot, MySQL |
 
-## Expérience
+## Experience
 
-- **RFC Tunisie**, stage BI et analyse de données (juin à août 2026) : KPI, tableaux de bord Power BI, nettoyage de données avec Excel, SQL et Python
-- **SRTGN**, stage IT (juin à juillet 2025) : bases SQL, rapports Jaspersoft, Windows Server et Active Directory
+- **RFC Tunisie**, BI and data analysis intern (June to August 2026): KPIs, Power BI dashboards, data cleaning with Excel, SQL and Python
+- **SRTGN**, IT intern (June to July 2025): SQL databases, Jaspersoft reports, Windows Server and Active Directory
